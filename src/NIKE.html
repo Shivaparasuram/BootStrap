@@ -1,0 +1,335 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <style>
+        .product-card {
+          width: 18rem;
+          margin: 10px;
+          display: flex;
+          flex-direction: column;
+        }
+
+        .card-img-top {
+          height: 300PX;       /* Fixed height for all images */
+          object-fit: cover;   /* Ensures images scale nicely */
+        }
+
+        .card-body {
+          display: flex;
+          flex-direction: column;
+        }
+
+        .price {
+          color: red;
+        }
+
+        .btn-dark {
+          align-self: center;  /* Centers the button */
+          width: 100%;         /* Makes all buttons same width */
+        }
+    </style>
+
+
+
+<STYLE>
+    /*FOOTER*/
+
+
+    .footer {
+  background-color: #111;       /* Dark background */
+  color: #fff;                  /* White text */
+  display: flex;                /* Flexbox layout */
+  justify-content: space-around;/* Even spacing between sections */
+  align-items: center;          /* Vertical alignment */
+  padding: 20px;                /* Space inside footer */
+  flex-wrap: wrap;              /* Wrap on smaller screens */
+}
+
+.footer div {
+  flex: 1;                      /* Equal width for each section */
+  text-align: center;           /* Center align text */
+  margin: 10px;
+}
+
+.footer a {
+  color: #fff;                  /* White links */
+  text-decoration: none;        /* Remove underline */
+  margin: 0 10px;
+  font-weight: bold;
+}
+
+.footer a:hover {
+  color: #f00;                  /* Red hover effect */
+}
+
+.footer input[type="email"] {
+  padding: 8px;
+  border: none;
+  border-radius: 4px;
+  width: 80%;
+  margin-bottom: 10px;
+}
+
+.footer button {
+  padding: 8px 15px;
+  background-color: gold;       /* Red button */
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.footer button:hover {
+  background-color: red;       /* Darker red on hover */
+}
+</STYLE>
+</head>
+
+
+<body>
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+        <nav class="navbar bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">
+                    <img src="https://pngimg.com/d/nike_PNG18.png" alt="Logo" width="30" height="30" class="d-inline-block align-text-top">
+                   <STRONG>NIKE</STRONG>
+
+                </a>
+            </div>
+        </nav>        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="#">New & Features</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="#">Mens</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Womens</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Sale !
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">mens</a></li>
+                        <li><a class="dropdown-item" href="#">womens</a>
+                        <li><a class="dropdown-item" href="#">kids</a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item" href="#">More</a></li>
+                    </ul>
+                </li>
+
+            </ul>
+            <form class="d-flex" role="search">
+                <input class="form-control me-2" type="Search" placeholder="Search" aria-label="Search"/>
+                <button class="btn btn-outline-success"  type="Submit">Search</button>
+            </form>
+        </div>
+    </div>
+</nav>
+
+
+<div id="carouselExample" class="carousel slide">
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <img src="https://shorturl.at/7SROb" width="200px" height="350PX" class="d-block w-100" alt="...">
+        </div>
+        <div class="carousel-item">
+            <img src="https://tinyurl.com/5n7s9hu8" width="200px" height="350PX" class="d-block w-100" alt="...">
+        </div>
+        <div class="carousel-item">
+            <img src="https://shorturl.at/JToyG" width="200px" height="350PX" class="d-block w-100" alt="...">
+        </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+    </button>
+</div>
+
+
+<br>
+
+<div>
+
+<h4 class="text-center ">SNEAKER HUB FOR SIGMA !</h4>
+    <div class="container-fluid">
+        <div class="d-flex">
+
+
+            <div class="card" style="width: 18rem;">
+
+                <img src="https://tinyurl.com/ytf2f6wb" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title"><b>Air Force 1</b></h5>
+                    <p class="card-text">Men's Shoes
+                        <b style="color:red">MRP : ₹ 10 795.00</b>
+                        Inclusive of all taxes
+                        (Also includes all applicable duties)
+                        </p>
+                    <a href="#" class="btn btn-dark">Add to Bag</a>
+                </div>
+            </div>
+
+
+
+            <div class="card" style="width: 18rem;">
+                <img src="https://tinyurl.com/4xa84ynr" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title"><strong>Nike Air Force 1 '07 LV8</strong></h5>
+                    <p class="card-text">Men's Shoes
+                        <b style="color:red">MRP : ₹ 10 795.00</b>
+                        Inclusive of all taxes
+                        (Also includes all applicable duties)</p>
+                    <a href="#" class="btn btn-dark">Add to Bag</a>
+                </div>
+            </div>
+
+
+            <div class="card" style="width: 18rem;">
+                <img src="https://tinyurl.com/4sszfbup" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title"><b>Nike Air Force 1 '07</b></h5>
+                    <p class="card-text">Men's Shoes
+                        <b style="color:red">MRP : ₹ 11 895.00</b>
+                        Inclusive of all taxes
+                        (Also includes all applicable duties)</p>
+                    <a href="#" class="btn btn-dark">Add to Bag</a>
+                </div>
+            </div>
+
+
+            <div class="card" style="width: 18rem;">
+                <img src="https://tinyurl.com/yc7mhut7" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">
+                        <b>Air Jordan MVP 92</b></h5>
+                    <p class="card-text">Men's Slides
+                        <b style="color:red"> ₹ 12 630.00</b>
+                        Inclusive of all taxes
+                        (Also includes all applicable duties)</p>
+                    <a href="#" class="btn btn-dark">Add to Bag</a>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</div>
+
+<BR>
+
+<div>
+    <h4 class="text-center ">BRAVE WOMEN'S !</h4>
+    <div class="container-fluid">
+        <div class="d-flex">
+
+
+            <div class="card" style="width: 18rem;">
+
+                <img src="https://tinyurl.com/5y73ez22" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title"><b>Nike Cortez Leather</b></h5>
+                    <p class="card-text">Men's Shoes
+                        <b style="color:DeepPink">MRP : ₹ 11 895.00</b>
+                            Inclusive of all taxes
+                            (Also includes all applicable duties)
+                    </p>
+                    <a href="#" class="btn btn-dark">Add to Bag</a>
+                </div>
+            </div>
+
+
+
+            <div class="card" style="width: 18rem;">
+                <img src="https://tinyurl.com/tp2jdpwj" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title"><strong>Nike Air Force 1 '07 </strong></h5>
+                    <p class="card-text">Men's Shoes
+                        <b style="color:DeepPink">MRP : ₹ 10 795.00</b>
+                        Inclusive of all taxes
+                        (Also includes all applicable duties)</p>
+                    <a href="#" class="btn btn-dark">Add to Bag</a>
+                </div>
+            </div>
+
+
+            <div class="card" style="width: 18rem;">
+                <img src="https://tinyurl.com/3j4u6t82" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title"><b>Nike Shox Z</b></h5>
+                    <p class="card-text">Men's Shoes
+                        <b style="color:DeepPink">MRP : ₹ 11 895.00</b>
+                        Inclusive of all taxes
+                        (Also includes all applicable duties)</p>
+                    <a href="#" class="btn btn-dark">Add to Bag</a>
+                </div>
+            </div>
+
+
+            <div class="card" style="width: 18rem;">
+                <img src="https://tinyurl.com/8n2mdsas" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">
+                        <b>Nike Victori One</b></h5>
+                    <p class="card-text">Men's Slides
+                        <b style="color:DeepPink">MRP : ₹ 9 695.00</b>
+                        Inclusive of all taxes
+                        (Also includes all applicable duties)</p>
+                    <a href="#" class="btn btn-dark">Add to Bag</a>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+
+<div CLASS="footer">
+    <div class="one" style="text-align:center">
+        <a href="https://www.nike.com/in/help/">Help</a>
+        <p>Nike.support@gamil.com</p>
+        <p>📍United Kingdom</p>
+    </div>
+    <div class="two">
+        <input type="email" placeholder="Mail ID">
+        <button>Follow</button>
+    </div>
+    <div>
+        <a href="https://www.instagram.com/nike/?hl=en">Insta</a>
+        <a href="https://www.nike.com/in/stories/community">Community</a>
+        <a href="https://about.nike.com/en/">About</a>
+
+
+    </div>
+</div>
+
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
+
