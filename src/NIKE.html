@@ -9,12 +9,20 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 
     <style>
+
+
+
         .product-card {
           width: 18rem;
           margin: 10px;
           display: flex;
           flex-direction: column;
         }
+
+        .card {
+            margin: 15px;
+        }
+
 
         .card-img-top {
           height: 300PX;       /* Fixed height for all images */
@@ -94,17 +102,15 @@
 
 
 <body>
-<nav class="navbar navbar-expand-lg bg-body-tertiary">
+<nav class="navbar navbar-expand-lg">
     <div class="container-fluid">
-        <nav class="navbar bg-body-tertiary">
-            <div class="container-fluid">
-                <a class="navbar-brand" href="#">
-                    <img src="https://pngimg.com/d/nike_PNG18.png" alt="Logo" width="30" height="30" class="d-inline-block align-text-top">
-                   <STRONG>NIKE</STRONG>
+        <a class="navbar-brand d-flex align-items-center" href="#">
+            <img src="https://pngimg.com/d/nike_PNG18.png" width="35" alt="Nike">
 
-                </a>
-            </div>
-        </nav>        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <strong class="ms-2 logo-text">NIKE</strong>
+        </a>
+
+        <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
             <span class="navbar-toggler-icon"></span>
         </button>
         <div class="collapse navbar-collapse" id="navbarSupportedContent">
@@ -162,7 +168,6 @@
         <span class="visually-hidden">Next</span>
     </button>
 </div>
-
 
 <br>
 
@@ -312,13 +317,13 @@
         <p>📍United Kingdom</p>
     </div>
     <div class="two">
-        <input type="email" placeholder="Mail ID">
-        <button>Follow</button>
+        <input type="email" placeholder="Email" aria-label="Email">
+        <button onclick="alert('Thanx BUDDY !x')">Follow</button>
     </div>
     <div>
-        <a href="https://www.instagram.com/nike/?hl=en">Insta</a>
-        <a href="https://www.nike.com/in/stories/community">Community</a>
-        <a href="https://about.nike.com/en/">About</a>
+        <a href="https://www.instagram.com/nike/?hl=en" target="_blank">Insta</a>
+        <a href="https://www.nike.com/in/stories/community" target="_blank">Community</a>
+        <a href="https://about.nike.com/en/" target="_blank">About</a>
 
 
     </div>
