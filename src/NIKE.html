@@ -42,6 +42,16 @@
           align-self: center;  /* Centers the button */
           width: 100%;         /* Makes all buttons same width */
         }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            font-weight: 800;
+            margin: 70px 0 40px;
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
     </style>
 
 
@@ -119,18 +129,18 @@
                     <a class="nav-link active" aria-current="page" href="#">New & Features</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link active" aria-current="page" href="#">Mens</a>
+                    <a class="nav-link active" aria-current="page" href="#men">Mens</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="#">Womens</a>
+                    <a class="nav-link" href="#women">Womens</a>
                 </li>
                 <li class="nav-item dropdown">
                     <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                         Sale !
                     </a>
                     <ul class="dropdown-menu">
-                        <li><a class="dropdown-item" href="#">mens</a></li>
-                        <li><a class="dropdown-item" href="#">womens</a>
+                        <li><a class="dropdown-item" href="#men">mens</a></li>
+                        <li><a class="dropdown-item" href="#women">womens</a>
                         <li><a class="dropdown-item" href="#">kids</a></li>
                         <li><hr class="dropdown-divider"></li>
                         <li><a class="dropdown-item" href="#">More</a></li>
@@ -173,7 +183,7 @@
 
 <div>
 
-<h4 class="text-center ">SNEAKER HUB FOR SIGMA !</h4>
+<h4 class="section-title " ID="men">SNEAKER HUB FOR SIGMA !</h4>
     <div class="container-fluid">
         <div class="d-flex">
 
@@ -241,7 +251,7 @@
 <BR>
 
 <div>
-    <h4 class="text-center ">BRAVE WOMEN'S !</h4>
+    <h4 class="section-title " id="women">BRAVE WOMEN'S !</h4>
     <div class="container-fluid">
         <div class="d-flex">
 
@@ -308,25 +318,93 @@
 </div>
 
 
+<div CLASS="footer"
+     style="
+        background: linear-gradient(135deg, #0f0f0f, #1c1c1c);
+        color: #f5f5f5;
+        padding: 40px 20px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 30px;
+        font-family: Segoe UI, sans-serif;
+     ">
 
+    <div class="one" style="text-align:center; flex:1; min-width:200px;">
+        <a href="https://www.nike.com/in/help/" target="_blank"
+           style="color:#f5f5f5; text-decoration:none; font-weight:600;">
+            Help
+        </a>
+        <p style="margin:6px 0; font-size:14px;">
+            <a href="mailto:Nike.support@gamil.com">
+                Nike.support@gamil.com
+            </a>
+        </p>
+        <p style="margin:6px 0; font-size:14px;">
+            <a href="https://www.google.com/maps/search/?api=1&query=United+Kingdom"
+               target="_blank">
+                📍United Kingdom
+            </a>
+        </p>
 
-<div CLASS="footer">
-    <div class="one" style="text-align:center">
-        <a href="https://www.nike.com/in/help/">Help</a>
-        <p>Nike.support@gamil.com</p>
-        <p>📍United Kingdom</p>
     </div>
-    <div class="two">
-        <input type="email" placeholder="Email" aria-label="Email">
-        <button onclick="alert('Thanx BUDDY !x')">Follow</button>
+
+    <div class="two"
+         style="
+        flex:1;
+        min-width:220px;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        gap:12px;
+     ">
+
+        <input type="email" placeholder="Email" aria-label="Email"
+               style="
+                width:200px;
+                height:42px;
+                padding:0 16px;
+                border-radius:21px;
+                border:none;
+                outline:none;
+                font-size:14px;
+                box-sizing:border-box;
+           ">
+
+        <button onclick="alert('Thanx BUDDY !x')"
+                style="
+                height:42px;
+                padding:0 24px;
+                border-radius:21px;
+                border:none;
+                background:gold;
+                color:black;
+                font-weight:bold;
+                cursor:pointer;
+                white-space:nowrap;
+           ">
+            Follow
+        </button>
+
     </div>
-    <div>
-        <a href="https://www.instagram.com/nike/?hl=en" target="_blank">Insta</a>
-        <a href="https://www.nike.com/in/stories/community" target="_blank">Community</a>
-        <a href="https://about.nike.com/en/" target="_blank">About</a>
 
 
+    <div style="flex:1; min-width:200px; text-align:center;">
+        <a href="https://www.instagram.com/nike/?hl=en" target="_blank"
+           style="color:#f5f5f5; text-decoration:none; margin:0 10px;">
+            Insta
+        </a>
+        <a href="https://www.nike.com/in/stories/community" target="_blank"
+           style="color:#f5f5f5; text-decoration:none; margin:0 10px;">
+            Community
+        </a>
+        <a href="https://about.nike.com/en/" target="_blank"
+           style="color:#f5f5f5; text-decoration:none; margin:0 10px;">
+            About
+        </a>
     </div>
+
 </div>
 
 
