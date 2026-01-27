@@ -1,18 +1,51 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
+    <meta charset="UTF-8" />
     <title>Nike Sneaker Hub</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <!-- Bootstrap CSS -->
+
+
+    <div id="carouselExample" class="carousel slide">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://shorturl.at/7SROb" width="200px" height="350PX" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="https://tinyurl.com/5n7s9hu8" width="200px" height="350PX" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="https://shorturl.at/JToyG" width="200px" height="350PX" class="d-block w-100" alt="...">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+
+
+
+    <!-- Bootstrap -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- React -->
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
 
     <style>
         body {
           background: #f8f9fa;
         }
 
+        /* CARD HOVER EFFECT */
         .product-card {
           transition: all 0.3s ease;
           border-radius: 15px;
@@ -26,7 +59,8 @@
         .card-img-top {
           height: 260px;
           object-fit: cover;
-          border-radius: 15px 15px 0 0;
+          border-top-left-radius: 15px;
+          border-top-right-radius: 15px;
         }
 
         .price {
@@ -65,131 +99,102 @@
 </head>
 
 <body>
+<div id="root"></div>
 
-<!-- NAVBAR -->
-<nav class="navbar navbar-light bg-white shadow-sm px-3">
-    <span class="navbar-brand fw-bold">NIKE</span>
-    <div class="position-relative">
-        🛒 Cart
-        <span id="cartCount" class="cart-badge d-none">0</span>
-    </div>
-</nav>
+<script type="text/babel">
 
-<!-- BANNER CAROUSEL -->
-<div id="carouselExample" class="carousel slide mb-4" data-bs-ride="carousel">
-    <div class="carousel-inner">
-        <div class="carousel-item active">
-            <img src="https://shorturl.at/7SROb" width="200px" height="350PX" class="d-block w-100" alt="...">
-        </div>
-        <div class="carousel-item">
-            <img src="https://tinyurl.com/5n7s9hu8" width="200px" height="350PX" class="d-block w-100" alt="...">
-        </div>
-        <div class="carousel-item">
-            <img src="https://shorturl.at/JToyG" width="200px" height="350PX" class="d-block w-100" alt="...">
-        </div>
-    </div>
-
-    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
-        <span class="carousel-control-prev-icon"></span>
-    </button>
-    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
-        <span class="carousel-control-next-icon"></span>
-    </button>
-</div>
-
-<!-- FILTERS -->
-<div class="container my-4">
-    <div class="row g-2">
-        <div class="col-6 col-md-3">
-            <select id="categoryFilter" class="form-select">
-                <option value="All">All</option>
-                <option value="Men">Men</option>
-                <option value="Women">Women</option>
-            </select>
-        </div>
-        <div class="col-6 col-md-3">
-            <select id="priceSort" class="form-select">
-                <option value="">Sort by Price</option>
-                <option value="low">Low → High</option>
-                <option value="high">High → Low</option>
-            </select>
-        </div>
-    </div>
-</div>
-
-<!-- PRODUCTS -->
-<div class="container">
-    <div id="productGrid" class="row g-4"></div>
-</div>
-
-<!-- FOOTER -->
-<footer class="mt-5">
-    <p>© NIKE Sneaker Hub</p>
-    <a href="https://www.nike.com/in/help/" target="_blank">Help</a>
-    <a href="https://www.nike.com/in/stories/community" target="_blank">Community</a>
-    <a href="https://about.nike.com/en/" target="_blank">About</a>
-</footer>
-
-<!-- Bootstrap JS -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-
-<script>
     const PRODUCTS = [
-      {name:"Air Force 1", category:"Men", price:10795, img:"https://tinyurl.com/ytf2f6wb"},
-      {name:"AF 1 LV8", category:"Men", price:10795, img:"https://tinyurl.com/4xa84ynr"},
-      {name:"AF 1 '07", category:"Men", price:11895, img:"https://tinyurl.com/4sszfbup"},
-      {name:"Jordan MVP 92", category:"Men", price:12630, img:"https://tinyurl.com/yc7mhut7"},
-      {name:"Nike Cortez", category:"Women", price:11895, img:"https://tinyurl.com/5y73ez22"},
-      {name:"AF 1 Women", category:"Women", price:10795, img:"https://tinyurl.com/tp2jdpwj"},
-      {name:"Nike Shox", category:"Women", price:11895, img:"https://tinyurl.com/3j4u6t82"},
-      {name:"Nike Victori", category:"Women", price:9695, img:"https://tinyurl.com/8n2mdsas"}
+      {id:1, name:"Air Force 1", category:"Men", price:10795, img:"https://tinyurl.com/ytf2f6wb"},
+      {id:2, name:"AF 1 LV8", category:"Men", price:10795, img:"https://tinyurl.com/4xa84ynr"},
+      {id:3, name:"AF 1 '07", category:"Men", price:11895, img:"https://tinyurl.com/4sszfbup"},
+      {id:4, name:"Jordan MVP 92", category:"Men", price:12630, img:"https://tinyurl.com/yc7mhut7"},
+      {id:5, name:"Nike Cortez", category:"Women", price:11895, img:"https://tinyurl.com/5y73ez22"},
+      {id:6, name:"AF 1 Women", category:"Women", price:10795, img:"https://tinyurl.com/tp2jdpwj"},
+      {id:7, name:"Nike Shox", category:"Women", price:11895, img:"https://tinyurl.com/3j4u6t82"},
+      {id:8, name:"Nike Victori", category:"Women", price:9695, img:"https://tinyurl.com/8n2mdsas"},
     ];
 
-    let cartCount = 0;
+    function App() {
+      const [cart, setCart] = React.useState([]);
+      const [category, setCategory] = React.useState("All");
+      const [sort, setSort] = React.useState("");
 
-    function renderProducts(list) {
-      const grid = document.getElementById("productGrid");
-      grid.innerHTML = "";
+      const addToCart = (product) => {
+        setCart([...cart, product]);
+      };
 
-      list.forEach(p => {
-        grid.innerHTML += `
-          <div class="col-12 col-sm-6 col-md-4 col-lg-3">
-            <div class="card product-card h-100">
-              <img src="${p.img}" class="card-img-top">
-              <div class="card-body d-flex flex-column">
-                <h6 class="fw-bold">${p.name}</h6>
-                <p class="price">₹ ${p.price}</p>
-                <button class="btn btn-dark mt-auto" onclick="addToCart()">Add to Bag</button>
-              </div>
-            </div>
-          </div>`;
-      });
-    }
-
-    function addToCart() {
-      cartCount++;
-      const badge = document.getElementById("cartCount");
-      badge.textContent = cartCount;
-      badge.classList.remove("d-none");
-    }
-
-    document.getElementById("categoryFilter").addEventListener("change", filterProducts);
-    document.getElementById("priceSort").addEventListener("change", filterProducts);
-
-    function filterProducts() {
-      let category = document.getElementById("categoryFilter").value;
-      let sort = document.getElementById("priceSort").value;
-
-      let filtered = PRODUCTS.filter(p => category === "All" || p.category === category);
+      let filtered = PRODUCTS.filter(p =>
+        category === "All" ? true : p.category === category
+      );
 
       if (sort === "low") filtered.sort((a,b)=>a.price-b.price);
       if (sort === "high") filtered.sort((a,b)=>b.price-a.price);
 
-      renderProducts(filtered);
+      return (
+        <>
+          {/* NAVBAR */}
+          <nav className="navbar navbar-light bg-white shadow-sm px-3">
+            <span className="navbar-brand fw-bold">NIKE</span>
+            <div className="position-relative">
+              🛒 Cart
+              {cart.length > 0 && <span className="cart-badge">{cart.length}</span>}
+            </div>
+          </nav>
+
+          {/* FILTERS */}
+          <div className="container my-4">
+            <div className="row g-2">
+              <div className="col-6 col-md-3">
+                <select className="form-select" onChange={e=>setCategory(e.target.value)}>
+                  <option>All</option>
+                  <option>Men</option>
+                  <option>Women</option>
+                </select>
+              </div>
+              <div className="col-6 col-md-3">
+                <select className="form-select" onChange={e=>setSort(e.target.value)}>
+                  <option value="">Sort by Price</option>
+                  <option value="low">Low → High</option>
+                  <option value="high">High → Low</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          {/* PRODUCTS */}
+          <div className="container">
+            <div className="row g-4">
+              {filtered.map(p => (
+                <div key={p.id} className="col-12 col-sm-6 col-md-4 col-lg-3">
+                  <div className="card product-card h-100">
+                    <img src={p.img} className="card-img-top" />
+                    <div className="card-body d-flex flex-column">
+                      <h6 className="fw-bold">{p.name}</h6>
+                      <p className="price">₹ {p.price}</p>
+                      <button className="btn btn-dark mt-auto"
+                        onClick={()=>addToCart(p)}>
+                        Add to Bag
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* FOOTER */}
+          <footer className="mt-5">
+            <p>© NIKE Sneaker Hub</p>
+            <a href="#">Help</a>
+            <a href="#">Community</a>
+            <a href="#">About</a>
+          </footer>
+        </>
+      );
     }
 
-    renderProducts(PRODUCTS);
-</script>
+    ReactDOM.createRoot(document.getElementById("root")).render(<App />);
 
+</script>
 </body>
 </html>

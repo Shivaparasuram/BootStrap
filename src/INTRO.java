@@ -16,7 +16,7 @@ so developers don’t have to code everything from scratch
 Card -- for shopping items
 
 CONTAINERS -- 1 row have 12 columns --utilize complete browser window
-container-fluit - leave a space from left and right border --leave gap
+container-fluid - leave a space from left and right border --leave gap
 
 break points -- based on browser page the container size shrinks and expands
 
